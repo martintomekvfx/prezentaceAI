@@ -32,7 +32,7 @@ export function TitleSlide() {
           className="flex justify-between items-end pb-4"
         >
           <p className="text-lg opacity-50">
-            Od napadu k webu za tri hodiny.
+            Od nápadu k webu za tři hodiny.
           </p>
           <p className="font-mono text-sm opacity-30">
             Martin Tomek / 2026

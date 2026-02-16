@@ -16,9 +16,9 @@ export function VibeCodingSlide() {
 
         <div className="space-y-2">
           {[
-            'Nepisete kod.',
+            'Nepíšete kód.',
             'Popisujete, co chcete.',
-            'AI kod napise za vas.',
+            'AI kód napíše za vás.',
           ].map((line, i) => (
             <motion.p
               key={i}
@@ -38,7 +38,7 @@ export function VibeCodingSlide() {
           transition={{ delay: 0.7, duration: 0.3 }}
           className="mt-12 text-lg opacity-40"
         >
-          Jedinou dovednost, kterou potrebujete, je schopnost popsat, co chcete.
+          Jedinou dovednost, kterou potřebujete, je schopnost popsat, co chcete.
         </motion.p>
       </div>
     </SlideLayout>

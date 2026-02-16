@@ -2,9 +2,9 @@ import { motion } from 'framer-motion'
 import { SlideLayout } from '../components/presentation/SlideLayout'
 
 const TOOLS = [
-  { name: 'WINDSURF', desc: 'Editor s AI. Pisete co chcete, dostanete kod.' },
-  { name: 'CLAUDE CODE', desc: 'AI v terminalu. Textovy prikaz, hotovy projekt.' },
-  { name: 'GITHUB', desc: 'Kde zije vas kod. Zdarma hosting pres GitHub Pages.' },
+  { name: 'WINDSURF', desc: 'Editor s AI. Píšete co chcete, dostanete kód. windsurf - antigravity - cursor' },
+  { name: 'CLAUDE CODE', desc: 'AI v terminálu. Textový příkaz, hotový projekt.' },
+  { name: 'GITHUB', desc: 'Kde žije váš kód. Zdarma hosting přes GitHub Pages.' },
 ]
 
 export function ToolsSlide() {
@@ -16,7 +16,7 @@ export function ToolsSlide() {
         className="font-bold tracking-[-0.03em] mb-16"
         style={{ fontSize: 'clamp(48px, 8vw, 120px)' }}
       >
-        NASTROJE
+        NÁSTROJE
       </motion.h2>
 
       <div className="space-y-0 border border-black">

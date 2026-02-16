@@ -14,7 +14,7 @@ export function WhyPortfolioSlide() {
           className="font-bold tracking-[-0.03em] leading-[0.95]"
           style={{ fontSize: 'clamp(36px, 6vw, 90px)' }}
         >
-          PORTFOLIO NENI SBIRKA PRACI.
+          PORTFOLIO NENÍ SBÍRKA PRACÍ.
         </h2>
         <h2
           className="font-bold tracking-[-0.03em] leading-[0.95]"
@@ -31,12 +31,12 @@ export function WhyPortfolioSlide() {
           transition={{ delay: 0.2, duration: 0.3 }}
           className="flex-1 p-8 border-r border-black"
         >
-          <h3 className="font-bold text-xl mb-4 tracking-wider">HLEDAM PRACI</h3>
+          <h3 className="font-bold text-xl mb-4 tracking-wider">HLEDÁM PRÁCI</h3>
           <ul className="space-y-2 text-sm opacity-70">
-            <li>— Ukazat relevantni dovednosti</li>
+            <li>— Ukázat relevantní dovednosti</li>
             <li>— Demonstrovat workflow</li>
-            <li>— Popsat svou roli v tymu</li>
-            <li>— Ciste, profesionalni</li>
+            <li>— Popsat svou roli v týmu</li>
+            <li>— Čisté, profesionální</li>
           </ul>
         </motion.div>
         <motion.div
@@ -45,12 +45,12 @@ export function WhyPortfolioSlide() {
           transition={{ delay: 0.3, duration: 0.3 }}
           className="flex-1 p-8"
         >
-          <h3 className="font-bold text-xl mb-4 tracking-wider">PREZENTUJI TVORBU</h3>
+          <h3 className="font-bold text-xl mb-4 tracking-wider">PREZENTUJI TVŮRBU</h3>
           <ul className="space-y-2 text-sm opacity-70">
-            <li>— Autorsky pohled</li>
-            <li>— Process a myslenky</li>
-            <li>— Osobni estetika</li>
-            <li>— Experimentalni projekty</li>
+            <li>— Autorský pohled</li>
+            <li>— Proces a myšlenky</li>
+            <li>— Osobní estetika</li>
+            <li>— Experimentální projekty</li>
           </ul>
         </motion.div>
       </div>
@@ -61,7 +61,7 @@ export function WhyPortfolioSlide() {
         transition={{ delay: 0.5, duration: 0.3 }}
         className="mt-6 text-lg opacity-50"
       >
-        Oboji je v poradku. Dulezite je vedet, co delate.
+        Obojí je v pořádku. Důležité je vědět, co děláte.
       </motion.p>
     </SlideLayout>
   )

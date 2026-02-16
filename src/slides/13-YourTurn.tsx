@@ -20,7 +20,7 @@ export function YourTurnSlide() {
           transition={{ delay: 0.4, duration: 0.3 }}
           className="mt-8 text-lg opacity-40"
         >
-          Otevrete Windsurf. Zacnete psat.
+          Otevřete Windsurf. Začněte psát.
         </motion.p>
       </div>
     </SlideLayout>

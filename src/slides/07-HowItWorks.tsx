@@ -2,12 +2,12 @@ import { motion } from 'framer-motion'
 import { SlideLayout } from '../components/presentation/SlideLayout'
 
 const STEPS = [
-  { label: 'VAS TEXT', desc: 'Popisete, co chcete' },
-  { label: 'WINDSURF', desc: 'AI editor napise kod' },
+  { label: 'VÁŠ TEXT', desc: 'Popíšete, co chcete' },
+  { label: 'WINDSURF', desc: 'AI editor napíše kód' },
   { label: 'KOD', desc: 'HTML, CSS, JavaScript' },
-  { label: 'PROHLIZEC', desc: 'Vidite vysledek' },
-  { label: 'GITHUB', desc: 'Ulozite a nahrajete' },
-  { label: 'WEB', desc: 'Vase portfolio je online' },
+  { label: 'PROHLÍŽEČ', desc: 'Vidíte výsledek' },
+  { label: 'GITHUB', desc: 'Uložíte a nahrajete' },
+  { label: 'WEB', desc: 'Vaše portfolio je online' },
 ]
 
 export function HowItWorksSlide() {

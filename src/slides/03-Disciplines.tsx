@@ -8,11 +8,11 @@ interface Discipline {
 }
 
 const DISCIPLINES: Discipline[] = [
-  { name: 'CONCEPT ART', items: ['Staticke obrazky', 'Process ukazky', 'Mood boardy', 'Anotace a popis'] },
-  { name: 'VFX', items: ['Showreel', 'Before/After', 'Breakdown', 'Popis prace a role'] },
-  { name: '3D', items: ['Turntable', 'Wireframe/Clay', 'Ruzne pozy', 'Texturovaci sheety'] },
-  { name: 'ANIMACE', items: ['Showreel', 'Playblasty', 'Referencni videa', 'Popis procesu'] },
-  { name: 'MOTION', items: ['Showreel', 'Loopujici ukazky', 'Styleframes', 'Popis klienta'] },
+  { name: 'CONCEPT ART', items: ['Statické obrázky', 'Process ukázky', 'Mood boardy', 'Anotace a popis'] },
+  { name: 'VFX', items: ['Showreel', 'Before/After', 'Breakdown', 'Popis práce a role'] },
+  { name: '3D', items: ['Turntable', 'Wireframe/Clay', 'Různé pózy', 'Texturovací sheety'] },
+  { name: 'ANIMACE', items: ['Showreel', 'Playblasty', 'Referenční videa', 'Popis procesu'] },
+  { name: 'MOTION', items: ['Showreel', 'Loopující ukázky', 'Styleframes', 'Popis klienta'] },
   { name: 'GAME ART', items: ['In-engine screenshoty', 'Asset sheety', 'Environment breakdown', 'Technical specs'] },
 ]
 
@@ -27,7 +27,7 @@ export function DisciplinesSlide() {
         className="font-bold tracking-[-0.03em] mb-8"
         style={{ fontSize: 'clamp(32px, 5vw, 72px)' }}
       >
-        CO POTREBUJETE
+        CO POTŘEBUJETE
       </motion.h2>
 
       <div className="grid grid-cols-3 gap-0 border border-black">
@@ -43,7 +43,7 @@ export function DisciplinesSlide() {
             }`}
           >
             <div className="font-bold text-lg tracking-wider mb-2">{d.name}</div>
-            <div className="font-mono text-xs opacity-50">{d.items.length} polozek</div>
+            <div className="font-mono text-xs opacity-50">{d.items.length} položek</div>
           </motion.button>
         ))}
       </div>

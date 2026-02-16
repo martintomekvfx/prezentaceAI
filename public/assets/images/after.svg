@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <!-- Final comp - cinematic look -->
+  <!-- Sky gradient -->
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a1a"/>
+      <stop offset="60%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#2a2a3a"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a"/>
+      <stop offset="100%" style="stop-color:#0a0a0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <!-- Stars -->
+  <circle cx="120" cy="60" r="1" fill="white" opacity="0.8"/>
+  <circle cx="300" cy="40" r="1.5" fill="white" opacity="0.6"/>
+  <circle cx="500" cy="80" r="1" fill="white" opacity="0.7"/>
+  <circle cx="680" cy="30" r="1" fill="white" opacity="0.5"/>
+  <circle cx="200" cy="120" r="0.8" fill="white" opacity="0.4"/>
+  <circle cx="580" cy="100" r="1.2" fill="white" opacity="0.6"/>
+  <!-- Moon -->
+  <circle cx="650" cy="80" r="30" fill="#ddd" opacity="0.15"/>
+  <!-- Ground -->
+  <rect x="0" y="280" width="800" height="220" fill="url(#ground)"/>
+  <!-- City silhouette -->
+  <rect x="50" y="230" width="40" height="50" fill="#111"/>
+  <rect x="100" y="210" width="30" height="70" fill="#111"/>
+  <rect x="140" y="240" width="50" height="40" fill="#111"/>
+  <rect x="250" y="200" width="35" height="80" fill="#111"/>
+  <rect x="300" y="220" width="60" height="60" fill="#111"/>
+  <rect x="500" y="225" width="45" height="55" fill="#111"/>
+  <rect x="560" y="210" width="30" height="70" fill="#111"/>
+  <rect x="620" y="240" width="50" height="40" fill="#111"/>
+  <rect x="700" y="220" width="40" height="60" fill="#111"/>
+  <!-- Window lights -->
+  <rect x="260" y="215" width="4" height="4" fill="#ffcc44" opacity="0.6"/>
+  <rect x="275" y="230" width="4" height="4" fill="#ffcc44" opacity="0.4"/>
+  <rect x="515" y="245" width="4" height="4" fill="#ffcc44" opacity="0.5"/>
+  <rect x="310" y="235" width="4" height="4" fill="#ffcc44" opacity="0.3"/>
+  <!-- Person composited -->
+  <ellipse cx="400" cy="200" rx="60" ry="80" fill="#222"/>
+  <rect x="360" y="270" width="80" height="150" fill="#1a1a1a"/>
+  <!-- Rim light on person -->
+  <ellipse cx="400" cy="200" rx="60" ry="80" fill="none" stroke="#4a4a6a" stroke-width="2" opacity="0.5"/>
+  <!-- Atmospheric haze -->
+  <rect x="0" y="260" width="800" height="30" fill="#1a1a2e" opacity="0.5"/>
+  <!-- Color grade overlay -->
+  <rect width="800" height="500" fill="#000033" opacity="0.1"/>
+  <!-- Letterbox -->
+  <rect x="0" y="0" width="800" height="30" fill="black"/>
+  <rect x="0" y="470" width="800" height="30" fill="black"/>
+  <!-- Label -->
+  <text x="40" y="490" font-family="monospace" font-size="14" fill="#666">FINAL COMP</text>
+</svg>

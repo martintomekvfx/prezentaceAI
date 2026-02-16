@@ -5,17 +5,17 @@ const SITES = [
   {
     name: 'Three.js portfolia',
     url: 'awwwards.com',
-    note: 'Interaktivni, immersivni. Inspirace pro ty, kdo chteji experimentovat.',
+    note: 'Interaktivní, imerzivní. Inspirace pro ty, kdo chtějí experimentovat.',
   },
   {
     name: 'jakubjansa.com',
     url: 'jakubjansa.com',
-    note: 'Cesky umelec. Ciste, autorske. Obrazky mluvi, text doplnuje.',
+    note: 'Český umělec. Čisté, autorské. Obrázky mluví, text doplňuje.',
   },
   {
     name: 'paulinecurniejardin.com',
     url: 'paulinecurniejardin.com',
-    note: 'Minimalisticke. Galerie, zadne zbytecnosti. Prace v popredi.',
+    note: 'Minimalistické. Galerie, žádné zbytečnosti. Práce v popředí.',
   },
 ]
 

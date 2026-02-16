@@ -3,18 +3,18 @@ import { SlideLayout } from '../components/presentation/SlideLayout'
 import { CodeBlock } from '../components/ui/CodeBlock'
 
 const PROMPTS = [
-  `Vytvor minimalisticke portfolio pro VFX kompositora.
-Cernoby design, bez zaobleni. Sekce: showreel,
-before/after slider, seznam projektu s breakdowny.
-Pouzij React a Tailwind CSS.`,
-  `Postav portfolio pro concept artista s galerii
-a strankami projektu. Kazdy projekt ma nazev, popis,
-a galerii obrazku s lightboxem. Minimalisticky,
-cernoby design.`,
-  `Udelej portfolio pro 3D umelce s interaktivnim
-prohlizecem modelu (model-viewer). Turntable
-s ovladanim rychlosti, wireframe/solid prepinac.
-Cerna a bila, zadne zaobleni.`,
+  `Vytvořte minimalistické portfolio pro VFX kompozitora.
+Černobílý design, bez zaoblení. Sekce: showreel,
+before/after slider, seznam projektů s breakdowny.
+Použijte React a Tailwind CSS.`,
+  `Postavte portfolio pro concept artista s galerií
+a stránkami projektů. Každý projekt má název, popis,
+a galerii obrázků s lightboxem. Minimalistický,
+černobílý design.`,
+  `Udělejte portfolio pro 3D umělce s interaktivním
+prohlížečem modelů (model-viewer). Turntable
+s ovládáním rychlosti, wireframe/solid přepínač.
+Černá a bílá, žádná zaoblení.`,
 ]
 
 export function StarterPromptsSlide() {
@@ -26,7 +26,7 @@ export function StarterPromptsSlide() {
         className="font-bold tracking-[-0.03em] mb-8"
         style={{ fontSize: 'clamp(36px, 6vw, 80px)' }}
       >
-        NEVITE CO NAPSAT?
+        NEVÍTE CO NAPSAT?
       </motion.h2>
 
       <div className="space-y-4 max-h-[60vh] overflow-auto">

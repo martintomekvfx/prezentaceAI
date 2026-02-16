@@ -1,4 +1,4 @@
-import { useState, useCallback, useMemo } from 'react'
+import { useState, useCallback, Suspense } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { SLIDES, SLIDE_REGISTRY } from './data/slides'
 import { Progress } from './components/presentation/Progress'
@@ -80,7 +80,9 @@ export default function App() {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.15 }}
           >
-            <SlideComponent />
+            <Suspense fallback={<div className="w-screen h-screen bg-black" />}>
+              <SlideComponent />
+            </Suspense>
           </motion.div>
         )}
       </AnimatePresence>

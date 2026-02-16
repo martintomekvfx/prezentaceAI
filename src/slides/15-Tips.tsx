@@ -2,11 +2,11 @@ import { motion } from 'framer-motion'
 import { SlideLayout } from '../components/presentation/SlideLayout'
 
 const TIPS = [
-  { title: 'Ukazte svuj prinos', desc: 'Popiste co jste delali vy. Ne co delal tym.' },
-  { title: 'Kvalita nad kvantitou', desc: '5 skvělych praci > 20 prumernych.' },
-  { title: 'Kontext', desc: 'Ke kazdemu projektu: co, proc, jak, vase role.' },
-  { title: 'Breakdown', desc: 'Process je casto zajimavejsi nez vysledek.' },
-  { title: 'Aktualni prace', desc: 'Stare skolni projekty nemusite ukazovat.' },
+  { title: 'Ukažte svůj přínos', desc: 'Popište co jste dělali vy. Ne co dělal tým.' },
+  { title: 'Kvalita nad kvantitou', desc: '5 skvělých prací > 20 průměrných.' },
+  { title: 'Kontext', desc: 'K každému projektu: co, proč, jak, vaše role.' },
+  { title: 'Breakdown', desc: 'Proces je často zajímavější než výsledek.' },
+  { title: 'Aktuální práce', desc: 'Staré školní projekty nemusíte ukazovat.' },
 ]
 
 export function TipsSlide() {

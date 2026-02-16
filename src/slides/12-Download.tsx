@@ -10,7 +10,7 @@ export function DownloadSlide() {
         className="font-bold tracking-[-0.03em] mb-12"
         style={{ fontSize: 'clamp(48px, 8vw, 120px)' }}
       >
-        STAHUJTE
+        STAŽUJTE
       </motion.h2>
 
       <div className="grid grid-cols-2 gap-8">
@@ -41,7 +41,7 @@ export function DownloadSlide() {
               'Node.js (nodejs.org)',
               'Git (git-scm.com)',
               'Windsurf editor',
-              'GitHub ucet',
+              'GitHub účet',
             ].map((item, i) => (
               <div key={i} className="flex items-center gap-3">
                 <div className="w-5 h-5 border border-black shrink-0" />

@@ -32,7 +32,7 @@ export function WhoAreYouSlide() {
         className="font-bold tracking-[-0.03em] mb-12"
         style={{ fontSize: 'clamp(48px, 8vw, 120px)' }}
       >
-        CO DELATE?
+        CO DĚLÁTE?
       </motion.h2>
 
       <div className="grid grid-cols-3 gap-0 border border-black">
@@ -60,7 +60,7 @@ export function WhoAreYouSlide() {
         transition={{ delay: 0.6, duration: 0.3 }}
         className="mt-8 text-lg opacity-50"
       >
-        Kazda disciplina potrebuje jine veci. Pojdme se podivat.
+        Každá disciplina potřebuje jiné věci. Pojďme se podívat.
       </motion.p>
     </SlideLayout>
   )

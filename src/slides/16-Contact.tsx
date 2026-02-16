@@ -34,7 +34,7 @@ export function ContactSlide() {
           transition={{ delay: 0.3, duration: 0.3 }}
           className="text-sm opacity-40"
         >
-          Konzultace: compositing / analogove kamery / foceni a vyvolavani / street art
+          Konzultace: compositing / analogové kamery / focení a vyvolávání / street art
         </motion.div>
       </div>
     </SlideLayout>
